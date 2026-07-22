@@ -8,9 +8,14 @@ package com.mycompany.practice;
  *
  * @author muthi
  */
+import java.util.Scanner;
 public class Practice {
-
+//code that will user for their name
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Scanner Input = new Scanner(System.in);
+        String name;
+        System.out.println("What is your name? ");
+        name = Input.next();
+        System.out.println("Your name is " + name );
     }
 }
